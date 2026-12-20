@@ -22,3 +22,7 @@ Thumbs.db
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .dev.vars
+
+# Sign firmware (PlatformIO)
+firmware/.pio
+firmware/include/secrets.h
